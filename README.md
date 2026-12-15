@@ -36,7 +36,7 @@ An open hardware industrial motor-control board designed in KiCad. The controlle
 | `3v3_buck_converter.kicad_sch` | 5 V/USB to 3.3 V power selection |
 | `usb-c.kicad_sch` | USB-C connector and USB interface |
 | `isolated_rs485.kicad_sch` | Isolated ADM2587 RS-485 interface |
-| `servo_motor.kicad_sch` | DRV8701 servo/motor driver stage |
+| `servo_motor.kicad_sch` | DRV8701 servo motor driver stage |
 | `dc_motors.kicad_sch` | Two DRV8874 DC-motor channels |
 | `24vdc_relays.kicad_sch` | Relay drivers and relay terminal blocks |
 | `Fabrication_Files/` | Gerber, drill, BOM, placement, PDF, STEP, and Blender assets |
@@ -58,7 +58,7 @@ USB-C ── Connector ── USB interface ── STM32G474
                  └── USB 3.3 V rail
 
 STM32G474 ── ADM2587 ── Isolated RS-485 A/B
-          ├── DRV8701 ── Brushed Motor
+          ├── DRV8701 ── Servo Motor
           ├── DRV8874 x2 ── DC Motor 2 / DC Motor 3
           ├── Relay drivers ── Relay 1 / Relay 2
           ├── Encoder and limit-switch inputs
@@ -72,9 +72,9 @@ STM32G474 ── ADM2587 ── Isolated RS-485 A/B
 | 24 VDC input | Main power input |
 | USB-C | USB data and auxiliary USB power |
 | RS-485 A/B | Industrial differential serial communication |
-| Motor 1 | One DRV8701 brushed-motor channel with encoder feedback |
+| Servo Motor | One DRV8701 brushed-motor channel with encoder feedback |
+| DC Motor 1 | DRV8874 motor channel |
 | DC Motor 2 | DRV8874 motor channel |
-| DC Motor 3 | DRV8874 motor channel |
 | Relay 1 | COM / NO / NC contacts |
 | Relay 2 | COM / NO / NC contacts |
 | Limit switches | Two limit-switch inputs |
@@ -126,7 +126,7 @@ The `Fabrication_Files/` directory contains production assets:
 
 - **Gerber:** `Gerber/`
 - **Drill data:** `Drill/`
-- **Fabrication report:** `Fabrication_Files/Industrial_Motor_Controller.pdf`
+- **Schematic Diagram:** `Fabrication_Files/Industrial_Motor_Controller.pdf`
 - **Pick-and-place:** `Industrial_Motor_Controller-all.pos`
 - **BOM:** `Industrial_Motor_Controller.csv`
 - **STEP model:** `Industrial_Motor_Controller.step`
