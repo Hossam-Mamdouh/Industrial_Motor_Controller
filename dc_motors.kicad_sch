@@ -1,0 +1,7143 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1b7ee51d-d3df-4edf-af18-6fa02da27dae")
+	(paper "A4")
+	(lib_symbols
+		(symbol "lcsc_imported:22nF_(223)_±10%_50V"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "22nF (223) ±10% 50V"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C21122_C0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B223KB8NNNC_C21122.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "22nF (223) ±10% 50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C21122"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "SAMSUNG(三星)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "22nF_(223)_±10%_50V_1_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.032) (xy -0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032) (xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lcsc_imported:29_4KΩ_(2942)_±1%"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "29.4KΩ (2942) ±1%"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C22974_R0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF2942T5E_C22974.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "29.4KΩ (2942) ±1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C22974"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(厚声)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "29_4KΩ_(2942)_±1%_1_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lcsc_imported:CC0603JRX7R9BB104"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CC0603JRX7R9BB104"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C91183_C0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0603JRX7R9BB104_C91183.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "CC0603JRX7R9BB104"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C91183"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "YAGEO(国巨)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CC0603JRX7R9BB104_1_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.032) (xy -0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032) (xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lcsc_imported:DRV8874PWPR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DRV8874PWPR"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C1855818_HTSSOP-16_L5_0-W4_4-P0_65-LS6_4-BL-EP"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2302221400_Texas-Instruments-DRV8874PWPR_C1855818.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "DRV8874PWPR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C1855818"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TI(德州仪器)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DRV8874PWPR_1_1"
+				(rectangle
+					(start -11.43 12.7)
+					(end 11.43 -12.7)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -10.16 11.43)
+					(radius 0.381)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -13.97 7.62 0)
+					(length 2.54)
+					(name "EN/IN1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -13.97 5.08 0)
+					(length 2.54)
+					(name "PH/IN2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -13.97 2.54 0)
+					(length 2.54)
+					(name "nSLEEP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -13.97 0 0)
+					(length 2.54)
+					(name "nFAULT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -13.97 -2.54 0)
+					(length 2.54)
+					(name "VREF"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -13.97 -5.08 0)
+					(length 2.54)
+					(name "IPROPI"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -13.97 -7.62 0)
+					(length 2.54)
+					(name "IMODE"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -13.97 -10.16 0)
+					(length 2.54)
+					(name "OUT1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 13.97 -10.16 180)
+					(length 2.54)
+					(name "PGND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 13.97 -7.62 180)
+					(length 2.54)
+					(name "OUT2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 13.97 -5.08 180)
+					(length 2.54)
+					(name "VM"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 13.97 -2.54 180)
+					(length 2.54)
+					(name "VCP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 13.97 0 180)
+					(length 2.54)
+					(name "CPH"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 13.97 2.54 180)
+					(length 2.54)
+					(name "CPL"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 13.97 5.08 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 13.97 7.62 180)
+					(length 2.54)
+					(name "PMODE"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 13.97 10.16 180)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lcsc_imported:ESR03EZPF9100"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ESR03EZPF9100"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C7275366_R0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312272050_ROHM-Semicon-ESR03EZPF9100_C7275366.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "ESR03EZPF9100"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C7275366"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "ROHM(罗姆)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ESR03EZPF9100_1_1"
+				(rectangle
+					(start -2.54 1.27)
+					(end 2.54 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lcsc_imported:RC0603FR-0710KL"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "RC0603FR-0710KL"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C98220_R0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0603FR-0710KL_C98220.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "RC0603FR-0710KL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C98220"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "YAGEO(国巨)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RC0603FR-0710KL_1_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lcsc_imported:RC0603JR-071KL"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "RC0603JR-071KL"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C14676_R0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1808281542_YAGEO-RC0603JR-071KL_C14676.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "RC0603JR-071KL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C14676"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "YAGEO(国巨)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RC0603JR-071KL_1_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lcsc_imported:RX100UF50V90RV0105"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "RX100UF50V90RV0105"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C3445238_CAP-SMD_BD6_3-L6_6-W6_6-LS7_2-FD"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309221423_KNSCHA-RX100UF50V90RV0105_C3445238.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "RX100UF50V90RV0105"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C3445238"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "KNSCHA(科尼盛)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RX100UF50V90RV0105_1_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 1.778) (xy -1.778 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 1.778) (xy -0.508 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.1278 -1.7526)
+					(mid 0.4218 0.0211)
+					(end 1.1506 1.7856)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lcsc_imported:WJ128V-2P-5_0"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "P"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "WJ128V-2P-5.0"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C8269_CONN-TH_2P-P5_00_WJ128V-5_0-2P"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912251632_Ningbo-Kangnex-Elec-WJ128V-5-0-2P_C8269.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "WJ128V-2P-5.0"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C8269"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "KANGNEX(康奈克斯电气)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "WJ128V-2P-5_0_1_1"
+				(rectangle
+					(start -5.08 6.35)
+					(end 5.08 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -2.54 -6.35 90)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 -6.35 90)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 20.32 13.97)
+		(end 166.37 104.14)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "07ad5e9e-7f51-4496-bb62-5751e00ad1a8")
+	)
+	(rectangle
+		(start 171.45 13.97)
+		(end 281.94 71.12)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0fee0e56-9449-4901-801a-af2192bcc978")
+	)
+	(rectangle
+		(start 20.32 105.41)
+		(end 166.37 194.31)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "46577bad-ec19-44b2-a7cb-ca96f83e8d14")
+	)
+	(text "Limit Switches"
+		(exclude_from_sim no)
+		(at 231.14 20.066 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "3a7f5670-5bec-4b1d-8424-ad1f7248f037")
+	)
+	(text "24V DC Motor 1"
+		(exclude_from_sim no)
+		(at 85.598 18.542 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "e397071d-77fd-498d-b2e5-7877d5129c18")
+	)
+	(text "24V DC Motor 2\n"
+		(exclude_from_sim no)
+		(at 90.17 109.728 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "e744271f-26bc-4589-9281-bc33aeb42d83")
+	)
+	(junction
+		(at 43.18 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "15a68e7f-0283-484e-a59d-fd5d9e77e56d")
+	)
+	(junction
+		(at 43.18 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "400a1ba1-7cda-4d3c-9abc-03a5028ef15e")
+	)
+	(junction
+		(at 43.18 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "440b6767-ee71-40b8-9854-8ebdf174b406")
+	)
+	(junction
+		(at 43.18 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a6078dd-ddd8-425d-aa95-fef465d3f287")
+	)
+	(junction
+		(at 58.42 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d6cc6e1-d7ed-4d56-9bbf-c9de368176ba")
+	)
+	(junction
+		(at 58.42 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f098883-ae72-4891-843c-c2e210ff2f30")
+	)
+	(junction
+		(at 58.42 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1d0928f-047c-4873-955f-15e9c3900902")
+	)
+	(junction
+		(at 58.42 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "acccf88f-b1c6-4b25-830c-1633db0c9358")
+	)
+	(wire
+		(pts
+			(xy 208.28 58.42) (xy 194.31 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "049a0b87-57d7-403f-99a0-26c5a44125de")
+	)
+	(wire
+		(pts
+			(xy 127 181.61) (xy 124.46 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0558d360-cbd9-49b0-b0d1-fc851e64ca7b")
+	)
+	(wire
+		(pts
+			(xy 31.75 168.91) (xy 34.29 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08d2854f-d57b-442b-b4f5-fc2b3610d461")
+	)
+	(wire
+		(pts
+			(xy 83.82 60.96) (xy 80.01 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09045de9-7ac1-45b1-9c1a-12e4a1195831")
+	)
+	(wire
+		(pts
+			(xy 119.38 60.96) (xy 110.49 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a38686c-51d6-41bc-bb0b-1e8e847928de")
+	)
+	(wire
+		(pts
+			(xy 114.3 135.89) (xy 104.14 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b3a5282-25f4-4e73-9a85-ba99459b8a33")
+	)
+	(wire
+		(pts
+			(xy 110.49 143.51) (xy 104.14 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b4b5713-a80d-4649-be77-f0b035ab1b99")
+	)
+	(wire
+		(pts
+			(xy 114.3 133.35) (xy 104.14 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10e6e12d-d273-4df1-b2a8-f0d98eda51b9")
+	)
+	(wire
+		(pts
+			(xy 64.77 140.97) (xy 76.2 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1184f558-061f-44a2-82e0-508161e785de")
+	)
+	(wire
+		(pts
+			(xy 208.28 33.02) (xy 194.31 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12da7188-662c-4664-b6ea-e72482537040")
+	)
+	(wire
+		(pts
+			(xy 67.31 128.27) (xy 76.2 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13e8f47a-ff74-4643-abef-c19abd0d23e4")
+	)
+	(wire
+		(pts
+			(xy 101.6 46.99) (xy 105.41 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c23310d-a1f5-4d8b-ba0e-b2d73d6af245")
+	)
+	(wire
+		(pts
+			(xy 110.49 128.27) (xy 104.14 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2472c4bc-e498-4bd7-9797-b9235c6200d3")
+	)
+	(wire
+		(pts
+			(xy 106.68 49.53) (xy 101.6 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2572f076-044b-4a6f-954d-74975c5d7b76")
+	)
+	(wire
+		(pts
+			(xy 66.04 78.74) (xy 58.42 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b2a2910-3d11-4b92-a5ec-41efe21c678b")
+	)
+	(wire
+		(pts
+			(xy 31.75 60.96) (xy 49.53 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3651fdf4-a84a-4dc5-9969-2450fcd81340")
+	)
+	(wire
+		(pts
+			(xy 208.28 38.1) (xy 205.74 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c2e5214-cdf1-4bf5-b556-48bce0405c86")
+	)
+	(wire
+		(pts
+			(xy 107.95 36.83) (xy 101.6 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c519831-36b1-4999-b758-5b02cad90483")
+	)
+	(wire
+		(pts
+			(xy 31.75 71.12) (xy 50.8 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d130b68-7291-4371-aa7a-29da34b8221e")
+	)
+	(wire
+		(pts
+			(xy 208.28 63.5) (xy 205.74 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e7b782b-78ed-41a4-9ca0-64d04874b1e2")
+	)
+	(wire
+		(pts
+			(xy 31.75 85.09) (xy 31.75 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ed6e11a-da87-4fe2-98de-6d6297714077")
+	)
+	(wire
+		(pts
+			(xy 113.03 41.91) (xy 101.6 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40c67751-9aac-4353-948d-5e6e29d4229c")
+	)
+	(wire
+		(pts
+			(xy 252.73 31.75) (xy 245.11 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cb69290-cd07-4b20-82f2-aee442b38a07")
+	)
+	(wire
+		(pts
+			(xy 110.49 151.13) (xy 110.49 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5127a8d7-e9a3-4abc-aad2-ad395f21c55c")
+	)
+	(wire
+		(pts
+			(xy 31.75 161.29) (xy 31.75 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5148d386-bce9-41ca-9e7f-89901d92d3bf")
+	)
+	(wire
+		(pts
+			(xy 127 86.36) (xy 124.46 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5445d0d7-0a89-4fa4-b70a-fdc4024e72fd")
+	)
+	(wire
+		(pts
+			(xy 58.42 100.33) (xy 31.75 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5477bc74-bd73-4cb1-b73e-1fb60f930522")
+	)
+	(wire
+		(pts
+			(xy 68.58 39.37) (xy 73.66 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55846a08-60f6-481b-b1d1-5490d6ff4b06")
+	)
+	(wire
+		(pts
+			(xy 142.24 60.96) (xy 133.35 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b9d9f6a-1ef9-4fa3-851e-7496bd3c7dc9")
+	)
+	(wire
+		(pts
+			(xy 127 91.44) (xy 124.46 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bd5819a-4016-4efa-aa74-98a7c2829d0c")
+	)
+	(wire
+		(pts
+			(xy 31.75 78.74) (xy 34.29 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d91bee0-d6d1-4aba-95ab-81c0ed32f61f")
+	)
+	(wire
+		(pts
+			(xy 119.38 151.13) (xy 110.49 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e470202-9504-48c0-97af-2747326b449b")
+	)
+	(wire
+		(pts
+			(xy 137.16 71.12) (xy 133.35 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e5cff96-e13f-4961-aba1-b1955820b66a")
+	)
+	(wire
+		(pts
+			(xy 80.01 60.96) (xy 80.01 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6437723d-bae6-4002-8374-c63228567744")
+	)
+	(wire
+		(pts
+			(xy 66.04 44.45) (xy 73.66 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67d7026c-34b4-4f68-b047-56173620e066")
+	)
+	(wire
+		(pts
+			(xy 58.42 190.5) (xy 31.75 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7746dded-098e-4af7-a319-0b16110305f1")
+	)
+	(wire
+		(pts
+			(xy 107.95 31.75) (xy 101.6 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79e1d568-4a75-43be-9710-ec1fe3f8f681")
+	)
+	(wire
+		(pts
+			(xy 66.04 143.51) (xy 76.2 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a797b25-7c64-4f55-84ff-1edd6fbe8627")
+	)
+	(wire
+		(pts
+			(xy 31.75 151.13) (xy 49.53 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c3f75e2-ec56-4ede-871f-0ac35f887120")
+	)
+	(wire
+		(pts
+			(xy 68.58 41.91) (xy 73.66 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ee88725-c431-4ff7-9f96-efb11bc40bc4")
+	)
+	(wire
+		(pts
+			(xy 114.3 130.81) (xy 104.14 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "894edee5-2912-4d67-9712-9a280760581b")
+	)
+	(wire
+		(pts
+			(xy 58.42 180.34) (xy 58.42 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c963c94-8401-4e3d-84ff-1de7b7094b88")
+	)
+	(wire
+		(pts
+			(xy 110.49 60.96) (xy 110.49 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d3cc1f4-99d9-4bfa-af26-009c4e0d778e")
+	)
+	(wire
+		(pts
+			(xy 66.04 168.91) (xy 58.42 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f256fcc-7e54-4531-946c-9547b68047b2")
+	)
+	(wire
+		(pts
+			(xy 113.03 44.45) (xy 101.6 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9055343c-cbfb-4057-8e46-5002c1bac9eb")
+	)
+	(wire
+		(pts
+			(xy 71.12 138.43) (xy 76.2 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90e85b3e-94de-4555-93bc-e533e4379535")
+	)
+	(wire
+		(pts
+			(xy 80.01 161.29) (xy 80.01 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9135c9f3-9e00-4990-9769-32dbfbe151ff")
+	)
+	(wire
+		(pts
+			(xy 80.01 151.13) (xy 80.01 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92d463f3-d6bc-466b-893c-c19a5035f204")
+	)
+	(wire
+		(pts
+			(xy 110.49 125.73) (xy 104.14 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94d3875a-195f-4e83-8156-451fa9d951af")
+	)
+	(wire
+		(pts
+			(xy 31.75 175.26) (xy 31.75 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97adfa6c-6d1c-4a1c-bd7a-f9097ce129cb")
+	)
+	(wire
+		(pts
+			(xy 110.49 71.12) (xy 110.49 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98577613-16c3-48ea-984a-b747d1324c95")
+	)
+	(wire
+		(pts
+			(xy 91.44 71.12) (xy 80.01 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98a1dbc2-30d6-4a13-b94a-8fa5dc246e5a")
+	)
+	(wire
+		(pts
+			(xy 64.77 36.83) (xy 73.66 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "990c9f05-921d-478b-b224-94061096f2a1")
+	)
+	(wire
+		(pts
+			(xy 142.24 151.13) (xy 133.35 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c5e8770-18a5-4b42-8164-bf01533aec2e")
+	)
+	(wire
+		(pts
+			(xy 195.58 38.1) (xy 194.31 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cae0f14-2eae-4052-9e7e-c03bd27b48aa")
+	)
+	(wire
+		(pts
+			(xy 58.42 90.17) (xy 63.5 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a12808ab-8ddb-4b26-9a3d-442762160831")
+	)
+	(wire
+		(pts
+			(xy 67.31 100.33) (xy 58.42 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1b16a13-eb99-4675-ba8c-295b90e83069")
+	)
+	(wire
+		(pts
+			(xy 71.12 130.81) (xy 76.2 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a341a956-0909-4fb0-bf67-a2e59e8aeb3d")
+	)
+	(wire
+		(pts
+			(xy 71.12 133.35) (xy 76.2 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a71d5314-878e-460c-9acd-4cc76830dc81")
+	)
+	(wire
+		(pts
+			(xy 110.49 161.29) (xy 110.49 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7775c33-5329-403f-a659-e72e7f39ade8")
+	)
+	(wire
+		(pts
+			(xy 110.49 123.19) (xy 104.14 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8622a31-6ecd-4aec-9472-4be7c3f7bad5")
+	)
+	(wire
+		(pts
+			(xy 254 41.91) (xy 245.11 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0f5db53-c2f4-43e5-b600-cbaa009e6d9e")
+	)
+	(wire
+		(pts
+			(xy 31.75 190.5) (xy 31.75 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b141d25e-6a80-4933-81c4-cb74f7925f2e")
+	)
+	(wire
+		(pts
+			(xy 107.95 52.07) (xy 101.6 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b69ff8aa-b31a-4720-ae52-7f706b819d0f")
+	)
+	(wire
+		(pts
+			(xy 107.95 34.29) (xy 101.6 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd313968-11d6-4809-855e-3cf5bb081f7e")
+	)
+	(wire
+		(pts
+			(xy 80.01 71.12) (xy 80.01 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd5032c4-ce0c-422b-bb86-16fc1cfb5f35")
+	)
+	(wire
+		(pts
+			(xy 127 176.53) (xy 124.46 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2e95036-8685-42b7-8ad2-3a8437dd4a40")
+	)
+	(wire
+		(pts
+			(xy 110.49 71.12) (xy 119.38 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c66552a7-5aff-4c91-9471-d0f604e13a34")
+	)
+	(wire
+		(pts
+			(xy 68.58 46.99) (xy 73.66 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9e93f1b-4319-4f30-b07f-c3f834932fb6")
+	)
+	(wire
+		(pts
+			(xy 68.58 135.89) (xy 76.2 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca096061-f8d9-4df3-b27b-59f8ed2b9854")
+	)
+	(wire
+		(pts
+			(xy 254 66.04) (xy 245.11 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb15efac-af69-4fae-b541-271de7c13b41")
+	)
+	(wire
+		(pts
+			(xy 137.16 161.29) (xy 133.35 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd62f5f5-93f9-4e60-a187-35cad9d3129b")
+	)
+	(wire
+		(pts
+			(xy 83.82 151.13) (xy 80.01 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d071f8b5-a3ad-4fa4-8ec9-e22f4cd9e576")
+	)
+	(wire
+		(pts
+			(xy 31.75 71.12) (xy 31.75 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d11a797f-6015-40a1-9ebe-ab801412fd4a")
+	)
+	(wire
+		(pts
+			(xy 31.75 62.23) (xy 31.75 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d21dbec3-840c-4377-8bb9-588616a406d6")
+	)
+	(wire
+		(pts
+			(xy 110.49 161.29) (xy 119.38 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d580637d-9d0d-48f4-b731-a28f5aef81aa")
+	)
+	(wire
+		(pts
+			(xy 91.44 161.29) (xy 80.01 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6617f8a-c064-4157-9e09-802eb2ca9d04")
+	)
+	(wire
+		(pts
+			(xy 31.75 152.4) (xy 31.75 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7532b0f-fc6b-43a1-94ba-c50c52395737")
+	)
+	(wire
+		(pts
+			(xy 104.14 138.43) (xy 107.95 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d85d5c7f-bb3c-4e34-b1d9-2227f95faea5")
+	)
+	(wire
+		(pts
+			(xy 58.42 90.17) (xy 58.42 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd29efb7-40a5-4523-a0e9-024c022d54c5")
+	)
+	(wire
+		(pts
+			(xy 195.58 63.5) (xy 194.31 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dea87210-6ad5-48e4-971b-0cbd2711c59c")
+	)
+	(wire
+		(pts
+			(xy 109.22 140.97) (xy 104.14 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4025db7-8394-427d-afc9-a59ef52698b1")
+	)
+	(wire
+		(pts
+			(xy 113.03 39.37) (xy 101.6 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e675ed98-f010-4d4e-a2f4-39100d6ef0c9")
+	)
+	(wire
+		(pts
+			(xy 62.23 49.53) (xy 73.66 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea0dcd19-100e-4615-87bc-8739b6196df2")
+	)
+	(wire
+		(pts
+			(xy 31.75 100.33) (xy 31.75 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaea9cf2-c4c7-48ae-8814-8be04513cc7b")
+	)
+	(wire
+		(pts
+			(xy 31.75 161.29) (xy 50.8 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaf29504-d6f7-4316-849e-c3108cd6e0f1")
+	)
+	(wire
+		(pts
+			(xy 58.42 180.34) (xy 63.5 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed8f73f2-df8c-4f3e-8311-a3da2afd273c")
+	)
+	(wire
+		(pts
+			(xy 252.73 55.88) (xy 245.11 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edc253fd-5388-4c3d-8037-3dd298d4eaeb")
+	)
+	(wire
+		(pts
+			(xy 63.5 52.07) (xy 73.66 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efa20a33-05a5-4845-b9c7-1a2ed3bde62a")
+	)
+	(wire
+		(pts
+			(xy 64.77 34.29) (xy 73.66 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8693f4d-2a6c-43e3-9fd1-e111b607e2b5")
+	)
+	(wire
+		(pts
+			(xy 67.31 190.5) (xy 58.42 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff6b7c96-027f-4764-a525-4e757f09c283")
+	)
+	(wire
+		(pts
+			(xy 67.31 125.73) (xy 76.2 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffc185a1-1934-45c7-9c76-ca1ee901a8c2")
+	)
+	(global_label "LIMIT1_IN"
+		(shape input)
+		(at 208.28 38.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0460a6dc-9a79-40aa-832c-e0a131d35bad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.0343 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 67.31 190.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0af08da2-c1f3-4c41-a8c9-4ce4956f7a6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.1247 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR3_EN"
+		(shape input)
+		(at 67.31 125.73 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0d9be59e-bc3c-48d8-b6b4-06113992bfb9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.3182 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 107.95 36.83 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "134a2faf-fc0a-479d-8ddc-c6d8b3e10568")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.7647 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR3_nSLEEP"
+		(shape input)
+		(at 71.12 130.81 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "17e6517c-cd1a-4345-bae3-fc2bd0071cb1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 52.6531 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+24V_PROT"
+		(shape input)
+		(at 49.53 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "184acd0b-f7a9-48ab-9703-8c61a4b86c4d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.4009 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR3_IPROPI"
+		(shape input)
+		(at 34.29 168.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "18db478c-d826-4729-adf9-98a61a7c6ff3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 52.1524 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR3_B"
+		(shape input)
+		(at 127 181.61 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1a794d5c-86d1-4984-aadc-ce28a3854661")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7823 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CPL"
+		(shape input)
+		(at 119.38 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "20098d2d-7abe-4611-b348-09d5d697e623")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.9333 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR2_EN"
+		(shape input)
+		(at 64.77 34.29 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "20129fc4-f093-401a-b9a3-6beace1ab203")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.7782 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 208.28 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "22a88d49-e65c-4a11-8985-eabc77bd3252")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.0947 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR2_nFAULT"
+		(shape input)
+		(at 68.58 41.91 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "230de8ad-bbdf-4256-a22a-7fda259d4952")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.4153 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MOTOR3_A"
+		(shape input)
+		(at 127 176.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2405853a-16e3-47fe-84f6-5cb786bb2d75")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.6009 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 110.49 143.51 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2426ad5d-7fc6-4922-9899-1faa9bdb1534")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.3047 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "LIMIT2_IN"
+		(shape input)
+		(at 254 66.04 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2c1f3f2e-c8ab-43ee-babf-94f1ffb82e1c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.7543 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "LIMIT2_IN"
+		(shape input)
+		(at 208.28 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "308adaf9-e95e-47d9-8b91-a0dc84d98f8c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.0343 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR3_nFAULT"
+		(shape input)
+		(at 137.16 161.29 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "36414171-bc34-42bf-8e76-4634d5c33a37")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 155.3247 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "LIMIT1_IN"
+		(shape input)
+		(at 254 41.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3eb9e884-219f-4898-8901-717602769610")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.7543 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+24V_PROT"
+		(shape input)
+		(at 83.82 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3fc05745-70ed-41d8-a487-871d776c7761")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 97.6909 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR2_nSLEEP"
+		(shape input)
+		(at 68.58 39.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "41b0f4ab-4d13-4e5a-92be-4aa24b9dbbf5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.1131 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "CPL2"
+		(shape input)
+		(at 114.3 130.81 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4805110a-3e3c-42a1-9e0d-9e61d4bdd5d4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.0628 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VCP2"
+		(shape input)
+		(at 114.3 135.89 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4aba02b3-1580-4590-b440-37a861353009")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.1233 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+24V_PROT"
+		(shape input)
+		(at 107.95 138.43 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4acf26f8-5ad7-4cda-8585-798f8292b6dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.8209 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+3V3_MCU"
+		(shape input)
+		(at 142.24 151.13 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4c2b8ebf-4136-4eb6-9cae-15d3c321dd33")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 155.3247 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR2_B"
+		(shape input)
+		(at 106.68 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "51c516c3-b2f6-4769-8c04-e40271a73dea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.4623 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR2_nFAULT"
+		(shape input)
+		(at 137.16 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "53813c3f-d379-4b75-8b77-41c9499fae62")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 155.3247 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VCP2"
+		(shape input)
+		(at 91.44 161.29 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5567774c-61e1-4d11-a59e-5331f29445f0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.2633 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 110.49 123.19 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "583a4f54-75d8-454e-a6e1-693921bdc579")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.3047 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR3_nFAULT"
+		(shape input)
+		(at 71.12 133.35 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5bd01eab-2a86-4b73-a426-afc88ea22c13")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 52.9553 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 208.28 33.02 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "682d2cf8-8662-4fb8-adad-4af8e7e5ca68")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.0947 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CPL"
+		(shape input)
+		(at 113.03 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "69fb5eaa-5251-4b82-b39f-1c958131c9ae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.5833 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 107.95 31.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6c8e35af-8e7e-45b9-a898-e1885afd8e2c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.7647 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 107.95 34.29 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6d0f4d0e-2546-4901-8b06-e2da86f526f2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.7647 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+24V_PROT"
+		(shape input)
+		(at 83.82 151.13 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "737115ba-abde-4c26-989e-3f5470ad4a16")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 97.6909 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR2_B"
+		(shape input)
+		(at 127 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "75b5dce6-0fc7-442a-bec1-6d6e37d7be07")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7823 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CPH"
+		(shape input)
+		(at 113.03 41.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "792199d1-0bb7-4165-86fb-bdd750cdb6c4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.8857 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR2_PH"
+		(shape input)
+		(at 64.77 36.83 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7ab4f615-6067-4593-a1c3-e9f256e4a7e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.6572 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MOTOR2_IPROPI"
+		(shape input)
+		(at 34.29 78.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7ad9a41c-21be-447e-a07c-a103b26ba80b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 52.1524 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CPH2"
+		(shape input)
+		(at 119.38 161.29 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "814687e7-e227-476a-8a16-539251b30147")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 127.4452 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+24V_PROT"
+		(shape input)
+		(at 105.41 46.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8532aead-068b-4b93-99b5-a679ae5d0928")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.2809 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 50.8 161.29 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "85611b59-3bd1-4042-a9a3-2091037605ea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 62.6147 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR2_IPROPI"
+		(shape input)
+		(at 68.58 46.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "888991fe-bfd0-4c38-b5be-4c995ae2bdef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.7176 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MOTOR3_VREF"
+		(shape input)
+		(at 68.58 135.89 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8dd6814b-68cc-4004-89fc-190971931749")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 52.4715 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MOTOR3_VREF"
+		(shape input)
+		(at 63.5 180.34 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "92cf2411-374b-4054-ae85-68aebd7a0206")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.6085 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR3_A"
+		(shape input)
+		(at 66.04 143.51 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "98b3b67c-4f10-49f7-bab9-f14414e16803")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.4391 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3_MCU"
+		(shape input)
+		(at 66.04 168.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9c2db5a7-926e-4585-85f9-ba63c2680ba8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.1247 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VCP"
+		(shape input)
+		(at 113.03 44.45 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9d2dd2ed-6805-4baf-a183-7900dab668d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.6438 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR2_VREF"
+		(shape input)
+		(at 66.04 44.45 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a05702fb-b0b3-4dfd-9d83-f2f6a31b9aea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.9315 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MOTOR3_PH"
+		(shape input)
+		(at 67.31 128.27 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a3bc3cf3-b2cf-49c8-a241-14bb3d243a6c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.1972 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3_MCU"
+		(shape input)
+		(at 66.04 78.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a8987fd6-1da9-4301-8d9b-03d61dc250ad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.1247 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 107.95 52.07 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a8bf7692-0860-4ae7-a9ef-5762c8966747")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.7647 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR3_B"
+		(shape input)
+		(at 109.22 140.97 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "abf523c8-be39-48d8-909d-d24ab011196e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.0023 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CPL2"
+		(shape input)
+		(at 119.38 151.13 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ae31b4f6-b0a2-4460-a7a7-f3d84b158304")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 127.1428 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 50.8 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bd5b0eed-50e4-4c60-80ee-00e957c56dd9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 62.6147 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR2_A"
+		(shape input)
+		(at 63.5 52.07 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bd679e71-71b9-4e68-9277-b9c5eb092cbc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.8991 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 110.49 125.73 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bd81b392-e18f-455c-9037-3e13da68c8db")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.3047 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 67.31 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c2806a7a-3783-4490-8f98-f57d108e901a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.1247 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CPH2"
+		(shape input)
+		(at 114.3 133.35 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c912278b-d577-4837-9af7-96775f741d19")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.3652 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 64.77 140.97 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ca96170a-5336-406e-bcad-3633af1ffc35")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 52.9553 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3_MCU"
+		(shape input)
+		(at 142.24 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cd6d898a-2eba-4dba-a2e2-4cca1e913140")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 155.3247 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+3V3_MCU"
+		(shape input)
+		(at 252.73 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cfa35109-5ad5-468b-af7a-853cedd6f417")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.8147 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR2_VREF"
+		(shape input)
+		(at 63.5 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e0c62601-fe6a-4059-a766-17fe2665eb87")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.6085 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VCP"
+		(shape input)
+		(at 91.44 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e56bb3d1-4ce3-4680-933d-21bd5386c4ed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 98.0538 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MOTOR2_A"
+		(shape input)
+		(at 127 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e66bd139-7e43-4cf0-953e-eaa98a40a455")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.6009 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 110.49 128.27 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e7a71bc6-b000-4326-bf8f-74c54649f0f1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.3047 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CPH"
+		(shape input)
+		(at 119.38 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ee7a6e0b-2640-4eee-a666-79d4a5a1ba71")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 126.2357 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+24V_PROT"
+		(shape input)
+		(at 49.53 151.13 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "effc2b64-efa9-4e83-8805-0dba4dbb71d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.4009 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+3V3_MCU"
+		(shape input)
+		(at 252.73 31.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f9f4e87a-1186-4706-9577-f51e1b2cf104")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.8147 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND_PWR"
+		(shape input)
+		(at 62.23 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fb0132fe-90cd-413c-8656-ad32d2f5060e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.4153 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MOTOR3_IPROPI"
+		(shape input)
+		(at 71.12 138.43 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fd9ff8fe-cd45-4236-bc05-38693a6dacee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.2576 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:DRV8874PWPR")
+		(at 87.63 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "100b0e59-88c7-48d0-a991-91e2e6b30eb7")
+		(property "Reference" "U9"
+			(at 87.63 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DRV8874PWPR"
+			(at 87.63 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C1855818_HTSSOP-16_L5_0-W4_4-P0_65-LS6_4-BL-EP"
+			(at 87.63 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2302221400_Texas-Instruments-DRV8874PWPR_C1855818.pdf"
+			(at 85.344 41.783 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DRV8874PWPR"
+			(at 87.63 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1855818"
+			(at 87.63 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI(德州仪器)"
+			(at 87.63 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3557cb8a-d2d2-49ce-a5d5-60f20a9898e4")
+		)
+		(pin "6"
+			(uuid "cf25d1b1-50aa-4e72-96ef-c7c5077947ad")
+		)
+		(pin "4"
+			(uuid "7b7a1e97-cec7-4f84-adb4-ddc4dfc9f766")
+		)
+		(pin "3"
+			(uuid "6f3ea757-383b-467e-87a4-99817d9a98ba")
+		)
+		(pin "16"
+			(uuid "7c875733-06af-4bb7-a4d8-48768583dc89")
+		)
+		(pin "14"
+			(uuid "8bdd28c8-12bf-4db8-a564-57ebaed4ce8d")
+		)
+		(pin "15"
+			(uuid "cb9b896f-db90-4cde-ac0e-4f9be07d5e15")
+		)
+		(pin "1"
+			(uuid "1455502b-b5ba-49e9-96cf-7dc1f33c1693")
+		)
+		(pin "12"
+			(uuid "5548e0ac-9a7d-4290-afdc-a2694a0a6fa0")
+		)
+		(pin "7"
+			(uuid "d6f10d02-1ec3-45df-b710-8c666ddc7d36")
+		)
+		(pin "17"
+			(uuid "f3358d12-f96c-44d3-b5de-e99f9f058e80")
+		)
+		(pin "11"
+			(uuid "a6d114fb-22fd-4315-9c0d-3bb31426ced8")
+		)
+		(pin "5"
+			(uuid "292d3c2b-0112-473d-8bdd-e63cc8ca3abc")
+		)
+		(pin "13"
+			(uuid "116a9bb8-25c6-49d9-9343-fafab872df4f")
+		)
+		(pin "8"
+			(uuid "69af5176-12c7-434a-a964-8b82eeca0fb9")
+		)
+		(pin "10"
+			(uuid "4a93cc38-9b50-4d21-a1c7-3d927e0039b4")
+		)
+		(pin "9"
+			(uuid "2cd1405b-5531-4614-a108-83e799d57838")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:29_4KΩ_(2942)_±1%")
+		(at 58.42 185.42 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3490f56f-0c3c-4e27-8dc5-93e8a678f329")
+		(property "Reference" "R44"
+			(at 60.96 184.1499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "29.4KΩ"
+			(at 60.96 186.6899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C22974_R0603"
+			(at 48.26 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF2942T5E_C22974.pdf"
+			(at 58.547 183.134 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "29.4KΩ (2942) ±1%"
+			(at 58.42 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22974"
+			(at 58.42 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 58.42 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7201457e-206c-45f2-9ab2-68c47d73a66a")
+		)
+		(pin "2"
+			(uuid "9039fe9e-5e46-4993-a3f7-82604b122225")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:RC0603FR-0710KL")
+		(at 245.11 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "413dc212-cd4c-45d9-a801-96a76a51f018")
+		(property "Reference" "R35"
+			(at 249.174 59.944 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 249.174 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C98220_R0603"
+			(at 234.95 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0603FR-0710KL_C98220.pdf"
+			(at 245.237 58.674 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RC0603FR-0710KL"
+			(at 245.11 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
+			(at 245.11 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO(国巨)"
+			(at 245.11 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65ee9e25-6c84-46b9-b8b7-8fae5ee28044")
+		)
+		(pin "2"
+			(uuid "a585f190-2403-42f3-8d58-37927afd8049")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:RC0603FR-0710KL")
+		(at 58.42 173.99 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f9fdcb0-4a7c-4a9d-b99e-e51008862429")
+		(property "Reference" "R42"
+			(at 62.484 172.974 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 62.484 175.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C98220_R0603"
+			(at 48.26 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0603FR-0710KL_C98220.pdf"
+			(at 58.547 171.704 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RC0603FR-0710KL"
+			(at 58.42 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
+			(at 58.42 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO(国巨)"
+			(at 58.42 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e6a7413e-8e05-4d8e-9b3e-25a512dcb575")
+		)
+		(pin "2"
+			(uuid "023cbbc5-7312-4187-b1e4-6bf8fe180629")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:RC0603JR-071KL")
+		(at 200.66 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "50a5400b-0bff-4497-8c42-2d33022791be")
+		(property "Reference" "R34"
+			(at 200.66 36.068 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1kΩ"
+			(at 200.66 40.132 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C14676_R0603"
+			(at 200.66 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1808281542_YAGEO-RC0603JR-071KL_C14676.pdf"
+			(at 198.374 37.973 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RC0603JR-071KL"
+			(at 200.66 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14676"
+			(at 200.66 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO(国巨)"
+			(at 200.66 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "44fd241f-a446-48a0-9a0b-2d3bab5c092d")
+		)
+		(pin "2"
+			(uuid "6be94b7b-c5a7-4599-8964-340f446fbf68")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:CC0603JRX7R9BB104")
+		(at 80.01 156.21 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5ea9eec1-5ec6-42c1-903c-f1000c59b6d7")
+		(property "Reference" "C46"
+			(at 82.55 154.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 82.296 157.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C91183_C0603"
+			(at 69.85 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0603JRX7R9BB104_C91183.pdf"
+			(at 80.137 153.924 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CC0603JRX7R9BB104"
+			(at 80.01 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C91183"
+			(at 80.01 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO(国巨)"
+			(at 80.01 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a6e9215-894c-4fe7-90e8-f99a26c1e621")
+		)
+		(pin "2"
+			(uuid "3c794139-168d-421d-9c51-755a9dcce4f7")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "C46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:WJ128V-2P-5_0")
+		(at 187.96 35.56 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6103e399-40b1-429d-873a-50647f6d87b1")
+		(property "Reference" "J_SWITCH1"
+			(at 189.992 29.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WJ128V-2P-5.0"
+			(at 180.34 36.8299 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C8269_CONN-TH_2P-P5_00_WJ128V-5_0-2P"
+			(at 198.12 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912251632_Ningbo-Kangnex-Elec-WJ128V-5-0-2P_C8269.pdf"
+			(at 187.833 33.274 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "WJ128V-2P-5.0"
+			(at 187.96 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8269"
+			(at 187.96 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KANGNEX(康奈克斯电气)"
+			(at 187.96 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c49da90-69fe-46b6-b91c-64d7d710f451")
+		)
+		(pin "2"
+			(uuid "aa88ab5e-84ac-4560-8963-708ec549e587")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "J_SWITCH1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:RC0603JR-071KL")
+		(at 200.66 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63573667-3ff3-48d9-acc4-ed33802272db")
+		(property "Reference" "R36"
+			(at 200.66 61.468 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1kΩ"
+			(at 200.66 65.532 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C14676_R0603"
+			(at 200.66 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1808281542_YAGEO-RC0603JR-071KL_C14676.pdf"
+			(at 198.374 63.373 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RC0603JR-071KL"
+			(at 200.66 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14676"
+			(at 200.66 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO(国巨)"
+			(at 200.66 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f2b88b6-5acd-46a3-8868-caa8bd1957e1")
+		)
+		(pin "2"
+			(uuid "0c665d7c-155c-429c-93a7-f0d43fa2cd3d")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:22nF_(223)_±10%_50V")
+		(at 110.49 156.21 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68239f38-87f5-4600-af90-2a24ee61933d")
+		(property "Reference" "C47"
+			(at 112.776 154.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22nF"
+			(at 112.776 157.734 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C21122_C0603"
+			(at 100.33 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B223KB8NNNC_C21122.pdf"
+			(at 110.617 153.924 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "22nF (223) ±10% 50V"
+			(at 110.49 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21122"
+			(at 110.49 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 110.49 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea9fe928-fb50-41a9-a028-b527951fd227")
+		)
+		(pin "2"
+			(uuid "4453f8c8-6d60-4cb9-8613-3afcc2774bfb")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "C47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:RC0603FR-0710KL")
+		(at 133.35 66.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "69d777d6-89e8-474a-86ba-78a27a9ab756")
+		(property "Reference" "R37"
+			(at 137.414 65.024 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 137.414 67.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C98220_R0603"
+			(at 123.19 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0603FR-0710KL_C98220.pdf"
+			(at 133.477 63.754 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RC0603FR-0710KL"
+			(at 133.35 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
+			(at 133.35 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO(国巨)"
+			(at 133.35 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "810ac28b-6dc9-47cf-a1d3-9c49c9362bba")
+		)
+		(pin "2"
+			(uuid "140e1b62-67a3-4f10-b68c-8bede66e7f79")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "R37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:CC0603JRX7R9BB104")
+		(at 31.75 156.21 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "72d1b9d7-e90f-48ef-94ef-1ba42159bd92")
+		(property "Reference" "C44"
+			(at 34.29 155.194 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 33.528 157.734 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C91183_C0603"
+			(at 21.59 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0603JRX7R9BB104_C91183.pdf"
+			(at 31.877 153.924 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CC0603JRX7R9BB104"
+			(at 31.75 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C91183"
+			(at 31.75 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO(国巨)"
+			(at 31.75 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51c559f4-cf5d-4f52-8f86-633318d742ac")
+		)
+		(pin "2"
+			(uuid "0402099a-c1aa-4da2-aaf0-916a7cb79218")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "C44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:RC0603FR-0710KL")
+		(at 245.11 36.83 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "749d3190-8c40-40e9-a41c-5f1d13e74471")
+		(property "Reference" "R33"
+			(at 249.174 35.814 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 249.174 38.1 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C98220_R0603"
+			(at 234.95 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0603FR-0710KL_C98220.pdf"
+			(at 245.237 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RC0603FR-0710KL"
+			(at 245.11 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
+			(at 245.11 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO(国巨)"
+			(at 245.11 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d613e52-bd4b-4c9b-89c9-dad30d3c992b")
+		)
+		(pin "2"
+			(uuid "578b16a2-1705-4f66-a754-8a7dbc1c4207")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:RX100UF50V90RV0105")
+		(at 43.18 156.21 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "798523bf-64d2-4bc7-a63a-460c443c0b13")
+		(property "Reference" "C45"
+			(at 45.72 154.9399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100µF"
+			(at 45.72 157.4799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C3445238_CAP-SMD_BD6_3-L6_6-W6_6-LS7_2-FD"
+			(at 33.02 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309221423_KNSCHA-RX100UF50V90RV0105_C3445238.pdf"
+			(at 43.307 153.924 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RX100UF50V90RV0105"
+			(at 43.18 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3445238"
+			(at 43.18 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KNSCHA(科尼盛)"
+			(at 43.18 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1d01e45f-717f-440f-944a-5c999c68c334")
+		)
+		(pin "1"
+			(uuid "2f7efc67-09e9-4e25-b511-f7c36161c329")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "C45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:RC0603FR-0710KL")
+		(at 133.35 156.21 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "80155201-b4e2-4760-b358-9fa74e0e9126")
+		(property "Reference" "R41"
+			(at 137.414 155.194 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 137.414 157.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C98220_R0603"
+			(at 123.19 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0603FR-0710KL_C98220.pdf"
+			(at 133.477 153.924 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RC0603FR-0710KL"
+			(at 133.35 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
+			(at 133.35 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO(国巨)"
+			(at 133.35 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85950b46-e5cb-4121-a5f2-495c3de53315")
+		)
+		(pin "2"
+			(uuid "c1c0b079-2faa-4375-9baa-f67db80af1ac")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:29_4KΩ_(2942)_±1%")
+		(at 58.42 95.25 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ef2c1d0-94d9-4756-9d97-82638c8507be")
+		(property "Reference" "R40"
+			(at 60.96 93.9799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "29.4KΩ"
+			(at 60.96 96.5199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C22974_R0603"
+			(at 48.26 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF2942T5E_C22974.pdf"
+			(at 58.547 92.964 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "29.4KΩ (2942) ±1%"
+			(at 58.42 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22974"
+			(at 58.42 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 58.42 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "444b7d4d-479a-42c7-a857-96cc5f584b23")
+		)
+		(pin "2"
+			(uuid "1a77560c-7aeb-4777-8f93-54e2f8dcc0a4")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "R40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:ESR03EZPF9100")
+		(at 31.75 90.17 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "943b2c27-0490-4ab1-a040-06356ef0d367")
+		(property "Reference" "R39"
+			(at 34.29 88.8999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "910Ω"
+			(at 34.29 91.4399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C7275366_R0603"
+			(at 21.59 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312272050_ROHM-Semicon-ESR03EZPF9100_C7275366.pdf"
+			(at 31.877 87.884 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESR03EZPF9100"
+			(at 31.75 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7275366"
+			(at 31.75 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ROHM(罗姆)"
+			(at 31.75 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d109528b-3d6b-4f5c-b927-5b940afbd47c")
+		)
+		(pin "2"
+			(uuid "263ddb4b-3c69-4aee-be8b-dbb312da8ebc")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:WJ128V-2P-5_0")
+		(at 187.96 60.96 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9e3e389c-b4d2-4bb9-b7da-d43230ec47fb")
+		(property "Reference" "J_SWITCH2"
+			(at 189.992 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WJ128V-2P-5.0"
+			(at 180.34 62.2299 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C8269_CONN-TH_2P-P5_00_WJ128V-5_0-2P"
+			(at 198.12 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912251632_Ningbo-Kangnex-Elec-WJ128V-5-0-2P_C8269.pdf"
+			(at 187.833 58.674 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "WJ128V-2P-5.0"
+			(at 187.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8269"
+			(at 187.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KANGNEX(康奈克斯电气)"
+			(at 187.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef711392-e29d-44e2-92f8-53e1b8ef3d01")
+		)
+		(pin "2"
+			(uuid "f9b2fad9-8573-4c69-942f-8ba010e043b9")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "J_SWITCH2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:CC0603JRX7R9BB104")
+		(at 80.01 66.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c2ca51e5-b558-418f-a9f0-75a13393679a")
+		(property "Reference" "C42"
+			(at 82.55 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 82.296 67.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C91183_C0603"
+			(at 69.85 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0603JRX7R9BB104_C91183.pdf"
+			(at 80.137 63.754 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CC0603JRX7R9BB104"
+			(at 80.01 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C91183"
+			(at 80.01 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO(国巨)"
+			(at 80.01 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "168ad985-3fcd-4f0f-a2ab-937259fe7c11")
+		)
+		(pin "2"
+			(uuid "e8758ae3-a1e9-49a0-8714-9630a9c89b15")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:ESR03EZPF9100")
+		(at 31.75 180.34 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d5977a79-f763-417f-ab38-666a9753d95b")
+		(property "Reference" "R43"
+			(at 34.29 179.0699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "910Ω"
+			(at 34.29 181.6099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C7275366_R0603"
+			(at 21.59 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312272050_ROHM-Semicon-ESR03EZPF9100_C7275366.pdf"
+			(at 31.877 178.054 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESR03EZPF9100"
+			(at 31.75 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7275366"
+			(at 31.75 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ROHM(罗姆)"
+			(at 31.75 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f88e885d-58fd-4996-bda2-d616ab801d4b")
+		)
+		(pin "2"
+			(uuid "b61119cc-74fc-4021-9950-1a731d469d57")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "R43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:WJ128V-2P-5_0")
+		(at 118.11 88.9 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d6998604-25de-47b3-ba7f-79f14a59c3ce")
+		(property "Reference" "J_MOTOR2"
+			(at 120.142 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WJ128V-2P-5.0"
+			(at 110.49 90.1699 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C8269_CONN-TH_2P-P5_00_WJ128V-5_0-2P"
+			(at 128.27 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912251632_Ningbo-Kangnex-Elec-WJ128V-5-0-2P_C8269.pdf"
+			(at 117.983 86.614 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "WJ128V-2P-5.0"
+			(at 118.11 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8269"
+			(at 118.11 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KANGNEX(康奈克斯电气)"
+			(at 118.11 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e64827e2-0194-4a79-9c52-8c05dbfff768")
+		)
+		(pin "2"
+			(uuid "098ce386-03c5-43fc-803a-5a1852181bd5")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "J_MOTOR2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:DRV8874PWPR")
+		(at 90.17 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df489ec8-d6e5-4c41-a593-4eb3482470f0")
+		(property "Reference" "U10"
+			(at 90.17 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DRV8874PWPR"
+			(at 90.17 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C1855818_HTSSOP-16_L5_0-W4_4-P0_65-LS6_4-BL-EP"
+			(at 90.17 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2302221400_Texas-Instruments-DRV8874PWPR_C1855818.pdf"
+			(at 87.884 133.223 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DRV8874PWPR"
+			(at 90.17 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1855818"
+			(at 90.17 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI(德州仪器)"
+			(at 90.17 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "79585d33-0b60-48f8-b4cb-62d8947384f7")
+		)
+		(pin "6"
+			(uuid "704a117d-4c52-420d-bea4-46dc6b7429c9")
+		)
+		(pin "4"
+			(uuid "634cb6ad-3281-4e0d-a29a-2bc44f09cc72")
+		)
+		(pin "3"
+			(uuid "0e2caf90-fb62-4035-95a5-28ffba8a763f")
+		)
+		(pin "16"
+			(uuid "f92932fe-cbb4-4db9-9d0b-00d647834eb9")
+		)
+		(pin "14"
+			(uuid "15d0266b-8b8e-4a21-a5e7-e8cefa1797a4")
+		)
+		(pin "15"
+			(uuid "ff2e950e-b79c-4941-aa4f-34a34ca9aa38")
+		)
+		(pin "1"
+			(uuid "837d005d-d552-4d9d-8f5f-18c867e91b83")
+		)
+		(pin "12"
+			(uuid "9c14e859-3567-4487-bcd6-a9e72afaf4e9")
+		)
+		(pin "7"
+			(uuid "139770fe-73e6-4aea-a1f7-2b8bbe81728d")
+		)
+		(pin "17"
+			(uuid "75ecb7a6-28d0-44d5-bfb2-75d34227d6e7")
+		)
+		(pin "11"
+			(uuid "2432a3be-ca52-45a4-9974-e39ef0852021")
+		)
+		(pin "5"
+			(uuid "7a40e654-96e5-46d6-b713-69cb44da55fa")
+		)
+		(pin "13"
+			(uuid "59711192-7112-4252-bb95-f405125a7cb0")
+		)
+		(pin "8"
+			(uuid "83fbc695-d0fd-49a6-8bd0-fbbdea2e4ca4")
+		)
+		(pin "10"
+			(uuid "3ad9e0dd-9b1e-4498-936b-9321c11583f6")
+		)
+		(pin "9"
+			(uuid "f7d064fd-ea46-40ec-be99-ac289aab23cc")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:RC0603FR-0710KL")
+		(at 58.42 83.82 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e1e33c98-c041-4207-bd96-d0b9f4fca723")
+		(property "Reference" "R38"
+			(at 62.484 82.804 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 62.484 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C98220_R0603"
+			(at 48.26 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0603FR-0710KL_C98220.pdf"
+			(at 58.547 81.534 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RC0603FR-0710KL"
+			(at 58.42 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
+			(at 58.42 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO(国巨)"
+			(at 58.42 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a26c0b2-cfef-4c4c-b8c0-f1cff68557d4")
+		)
+		(pin "2"
+			(uuid "98b41fdd-8a9d-4578-87fe-0e7bd74b5152")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:WJ128V-2P-5_0")
+		(at 118.11 179.07 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e4a27546-278c-4b10-a945-a6fa40deaaac")
+		(property "Reference" "J_MOTOR3"
+			(at 120.142 172.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WJ128V-2P-5.0"
+			(at 110.49 180.3399 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C8269_CONN-TH_2P-P5_00_WJ128V-5_0-2P"
+			(at 128.27 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912251632_Ningbo-Kangnex-Elec-WJ128V-5-0-2P_C8269.pdf"
+			(at 117.983 176.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "WJ128V-2P-5.0"
+			(at 118.11 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8269"
+			(at 118.11 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KANGNEX(康奈克斯电气)"
+			(at 118.11 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0ebd67f-c130-42c6-a295-bdbd45222ad4")
+		)
+		(pin "2"
+			(uuid "ff6daf41-d2ff-4a2c-9651-04624856f2f8")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "J_MOTOR3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:22nF_(223)_±10%_50V")
+		(at 110.49 66.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f8392fb7-1727-42de-addf-222e62a606ab")
+		(property "Reference" "C43"
+			(at 112.776 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22nF"
+			(at 112.776 67.564 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C21122_C0603"
+			(at 100.33 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B223KB8NNNC_C21122.pdf"
+			(at 110.617 63.754 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "22nF (223) ±10% 50V"
+			(at 110.49 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21122"
+			(at 110.49 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 110.49 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f72b872-d145-49e3-a277-40051c1bd58c")
+		)
+		(pin "2"
+			(uuid "df50ca0a-fcdb-421c-beea-f50793b833d5")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "C43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:CC0603JRX7R9BB104")
+		(at 31.75 66.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f990f56a-b038-4edc-b88b-f4c28103237a")
+		(property "Reference" "C40"
+			(at 34.29 65.024 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 33.528 67.564 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C91183_C0603"
+			(at 21.59 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0603JRX7R9BB104_C91183.pdf"
+			(at 31.877 63.754 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CC0603JRX7R9BB104"
+			(at 31.75 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C91183"
+			(at 31.75 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO(国巨)"
+			(at 31.75 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "867c076c-ca40-4aa8-a1de-b5aae18e69ab")
+		)
+		(pin "2"
+			(uuid "4b31ac26-c2f1-4ac3-a4f8-c494e2eb9455")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "C40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:RX100UF50V90RV0105")
+		(at 43.18 66.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ff752cec-332c-4d77-8c58-ac79cfa3c9f7")
+		(property "Reference" "C41"
+			(at 45.72 64.7699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100µF"
+			(at 45.72 67.3099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C3445238_CAP-SMD_BD6_3-L6_6-W6_6-LS7_2-FD"
+			(at 33.02 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309221423_KNSCHA-RX100UF50V90RV0105_C3445238.pdf"
+			(at 43.307 63.754 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RX100UF50V90RV0105"
+			(at 43.18 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3445238"
+			(at 43.18 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KNSCHA(科尼盛)"
+			(at 43.18 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0475057d-0278-4747-ae55-30baf8afdacd")
+		)
+		(pin "1"
+			(uuid "ac052c48-c2ac-435f-9a1b-4fd3af3740f9")
+		)
+		(instances
+			(project "Industrial_Motor_Controller"
+				(path "/e7c2751c-380f-45f5-95b0-0ca2c629491a/7765f083-934a-4c8c-ace6-00169a4c050e"
+					(reference "C41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(group ""
+		(uuid "0c4ea2e2-873e-4cfb-9107-127ec976c34a")
+		(members "0558d360-cbd9-49b0-b0d1-fc851e64ca7b" "08d2854f-d57b-442b-b4f5-fc2b3610d461"
+			"0af08da2-c1f3-4c41-a8c9-4ce4956f7a6e" "0b3a5282-25f4-4e73-9a85-ba99459b8a33"
+			"0b4b5713-a80d-4649-be77-f0b035ab1b99" "0d9be59e-bc3c-48d8-b6b4-06113992bfb9"
+			"10e6e12d-d273-4df1-b2a8-f0d98eda51b9" "1184f558-061f-44a2-82e0-508161e785de"
+			"13e8f47a-ff74-4643-abef-c19abd0d23e4" "15a68e7f-0283-484e-a59d-fd5d9e77e56d"
+			"17e6517c-cd1a-4345-bae3-fc2bd0071cb1" "18db478c-d826-4729-adf9-98a61a7c6ff3"
+			"1a794d5c-86d1-4984-aadc-ce28a3854661" "2405853a-16e3-47fe-84f6-5cb786bb2d75"
+			"2426ad5d-7fc6-4922-9899-1faa9bdb1534" "2472c4bc-e498-4bd7-9797-b9235c6200d3"
+			"3490f56f-0c3c-4e27-8dc5-93e8a678f329" "36414171-bc34-42bf-8e76-4634d5c33a37"
+			"440b6767-ee71-40b8-9854-8ebdf174b406" "46577bad-ec19-44b2-a7cb-ca96f83e8d14"
+			"4805110a-3e3c-42a1-9e0d-9e61d4bdd5d4" "4aba02b3-1580-4590-b440-37a861353009"
+			"4acf26f8-5ad7-4cda-8585-798f8292b6dc" "4c2b8ebf-4136-4eb6-9cae-15d3c321dd33"
+			"4f9fdcb0-4a7c-4a9d-b99e-e51008862429" "5127a8d7-e9a3-4abc-aad2-ad395f21c55c"
+			"5148d386-bce9-41ca-9e7f-89901d92d3bf" "5567774c-61e1-4d11-a59e-5331f29445f0"
+			"583a4f54-75d8-454e-a6e1-693921bdc579" "5bd01eab-2a86-4b73-a426-afc88ea22c13"
+			"5e470202-9504-48c0-97af-2747326b449b" "5ea9eec1-5ec6-42c1-903c-f1000c59b6d7"
+			"68239f38-87f5-4600-af90-2a24ee61933d" "72d1b9d7-e90f-48ef-94ef-1ba42159bd92"
+			"737115ba-abde-4c26-989e-3f5470ad4a16" "7746dded-098e-4af7-a319-0b16110305f1"
+			"798523bf-64d2-4bc7-a63a-460c443c0b13" "7a797b25-7c64-4f55-84ff-1edd6fbe8627"
+			"7c3f75e2-ec56-4ede-871f-0ac35f887120" "80155201-b4e2-4760-b358-9fa74e0e9126"
+			"814687e7-e227-476a-8a16-539251b30147" "85611b59-3bd1-4042-a9a3-2091037605ea"
+			"894edee5-2912-4d67-9712-9a280760581b" "8c963c94-8401-4e3d-84ff-1de7b7094b88"
+			"8dd6814b-68cc-4004-89fc-190971931749" "8f256fcc-7e54-4531-946c-9547b68047b2"
+			"90e85b3e-94de-4555-93bc-e533e4379535" "9135c9f3-9e00-4990-9769-32dbfbe151ff"
+			"92cf2411-374b-4054-ae85-68aebd7a0206" "92d463f3-d6bc-466b-893c-c19a5035f204"
+			"94d3875a-195f-4e83-8156-451fa9d951af" "97adfa6c-6d1c-4a1c-bd7a-f9097ce129cb"
+			"98b3b67c-4f10-49f7-bab9-f14414e16803" "9c2db5a7-926e-4585-85f9-ba63c2680ba8"
+			"9c5e8770-18a5-4b42-8164-bf01533aec2e" "a1d0928f-047c-4873-955f-15e9c3900902"
+			"a341a956-0909-4fb0-bf67-a2e59e8aeb3d" "a3bc3cf3-b2cf-49c8-a241-14bb3d243a6c"
+			"a71d5314-878e-460c-9acd-4cc76830dc81" "a7775c33-5329-403f-a659-e72e7f39ade8"
+			"a8622a31-6ecd-4aec-9472-4be7c3f7bad5" "abf523c8-be39-48d8-909d-d24ab011196e"
+			"acccf88f-b1c6-4b25-830c-1633db0c9358" "ae31b4f6-b0a2-4460-a7a7-f3d84b158304"
+			"b141d25e-6a80-4933-81c4-cb74f7925f2e" "bd81b392-e18f-455c-9037-3e13da68c8db"
+			"c2e95036-8685-42b7-8ad2-3a8437dd4a40" "c912278b-d577-4837-9af7-96775f741d19"
+			"ca096061-f8d9-4df3-b27b-59f8ed2b9854" "ca96170a-5336-406e-bcad-3633af1ffc35"
+			"cd62f5f5-93f9-4e60-a187-35cad9d3129b" "d071f8b5-a3ad-4fa4-8ec9-e22f4cd9e576"
+			"d580637d-9d0d-48f4-b731-a28f5aef81aa" "d5977a79-f763-417f-ab38-666a9753d95b"
+			"d6617f8a-c064-4157-9e09-802eb2ca9d04" "d7532b0f-fc6b-43a1-94ba-c50c52395737"
+			"d85d5c7f-bb3c-4e34-b1d9-2227f95faea5" "df489ec8-d6e5-4c41-a593-4eb3482470f0"
+			"e4025db7-8394-427d-afc9-a59ef52698b1" "e4a27546-278c-4b10-a945-a6fa40deaaac"
+			"e744271f-26bc-4589-9281-bc33aeb42d83" "e7a71bc6-b000-4326-bf8f-74c54649f0f1"
+			"eaf29504-d6f7-4316-849e-c3108cd6e0f1" "ed8f73f2-df8c-4f3e-8311-a3da2afd273c"
+			"effc2b64-efa9-4e83-8805-0dba4dbb71d7" "fd9ff8fe-cd45-4236-bc05-38693a6dacee"
+			"ff6b7c96-027f-4764-a525-4e757f09c283" "ffc185a1-1934-45c7-9c76-ca1ee901a8c2"
+		)
+	)
+	(group ""
+		(uuid "6fb3887a-430d-40c4-9823-c9398ea4c8e3")
+		(members "07ad5e9e-7f51-4496-bb62-5751e00ad1a8" "09045de9-7ac1-45b1-9c1a-12e4a1195831"
+			"0a38686c-51d6-41bc-bb0b-1e8e847928de" "100b0e59-88c7-48d0-a991-91e2e6b30eb7"
+			"134a2faf-fc0a-479d-8ddc-c6d8b3e10568" "184acd0b-f7a9-48ab-9703-8c61a4b86c4d"
+			"1c23310d-a1f5-4d8b-ba0e-b2d73d6af245" "20098d2d-7abe-4611-b348-09d5d697e623"
+			"20129fc4-f093-401a-b9a3-6beace1ab203" "230de8ad-bbdf-4256-a22a-7fda259d4952"
+			"2572f076-044b-4a6f-954d-74975c5d7b76" "2b2a2910-3d11-4b92-a5ec-41efe21c678b"
+			"3651fdf4-a84a-4dc5-9969-2450fcd81340" "3c519831-36b1-4999-b758-5b02cad90483"
+			"3d130b68-7291-4371-aa7a-29da34b8221e" "3ed6e11a-da87-4fe2-98de-6d6297714077"
+			"3fc05745-70ed-41d8-a487-871d776c7761" "400a1ba1-7cda-4d3c-9abc-03a5028ef15e"
+			"40c67751-9aac-4353-948d-5e6e29d4229c" "41b0f4ab-4d13-4e5a-92be-4aa24b9dbbf5"
+			"51c516c3-b2f6-4769-8c04-e40271a73dea" "53813c3f-d379-4b75-8b77-41c9499fae62"
+			"5445d0d7-0a89-4fa4-b70a-fdc4024e72fd" "5477bc74-bd73-4cb1-b73e-1fb60f930522"
+			"55846a08-60f6-481b-b1d1-5490d6ff4b06" "5b9d9f6a-1ef9-4fa3-851e-7496bd3c7dc9"
+			"5bd5819a-4016-4efa-aa74-98a7c2829d0c" "5d91bee0-d6d1-4aba-95ab-81c0ed32f61f"
+			"5e5cff96-e13f-4961-aba1-b1955820b66a" "6437723d-bae6-4002-8374-c63228567744"
+			"67d7026c-34b4-4f68-b047-56173620e066" "69d777d6-89e8-474a-86ba-78a27a9ab756"
+			"69fb5eaa-5251-4b82-b39f-1c958131c9ae" "6c8e35af-8e7e-45b9-a898-e1885afd8e2c"
+			"6d0f4d0e-2546-4901-8b06-e2da86f526f2" "75b5dce6-0fc7-442a-bec1-6d6e37d7be07"
+			"792199d1-0bb7-4165-86fb-bdd750cdb6c4" "79e1d568-4a75-43be-9710-ec1fe3f8f681"
+			"7ab4f615-6067-4593-a1c3-e9f256e4a7e3" "7ad9a41c-21be-447e-a07c-a103b26ba80b"
+			"7ee88725-c431-4ff7-9f96-efb11bc40bc4" "8532aead-068b-4b93-99b5-a679ae5d0928"
+			"888991fe-bfd0-4c38-b5be-4c995ae2bdef" "8a6078dd-ddd8-425d-aa95-fef465d3f287"
+			"8d3cc1f4-99d9-4bfa-af26-009c4e0d778e" "8d6cc6e1-d7ed-4d56-9bbf-c9de368176ba"
+			"8ef2c1d0-94d9-4756-9d97-82638c8507be" "8f098883-ae72-4891-843c-c2e210ff2f30"
+			"9055343c-cbfb-4057-8e46-5002c1bac9eb" "943b2c27-0490-4ab1-a040-06356ef0d367"
+			"98577613-16c3-48ea-984a-b747d1324c95" "98a1dbc2-30d6-4a13-b94a-8fa5dc246e5a"
+			"990c9f05-921d-478b-b224-94061096f2a1" "9d2dd2ed-6805-4baf-a183-7900dab668d7"
+			"a05702fb-b0b3-4dfd-9d83-f2f6a31b9aea" "a12808ab-8ddb-4b26-9a3d-442762160831"
+			"a1b16a13-eb99-4675-ba8c-295b90e83069" "a8987fd6-1da9-4301-8d9b-03d61dc250ad"
+			"a8bf7692-0860-4ae7-a9ef-5762c8966747" "b69ff8aa-b31a-4720-ae52-7f706b819d0f"
+			"bd313968-11d6-4809-855e-3cf5bb081f7e" "bd5032c4-ce0c-422b-bb86-16fc1cfb5f35"
+			"bd5b0eed-50e4-4c60-80ee-00e957c56dd9" "bd679e71-71b9-4e68-9277-b9c5eb092cbc"
+			"c2806a7a-3783-4490-8f98-f57d108e901a" "c2ca51e5-b558-418f-a9f0-75a13393679a"
+			"c66552a7-5aff-4c91-9471-d0f604e13a34" "c9e93f1b-4319-4f30-b07f-c3f834932fb6"
+			"cd6d898a-2eba-4dba-a2e2-4cca1e913140" "d11a797f-6015-40a1-9ebe-ab801412fd4a"
+			"d21dbec3-840c-4377-8bb9-588616a406d6" "d6998604-25de-47b3-ba7f-79f14a59c3ce"
+			"dd29efb7-40a5-4523-a0e9-024c022d54c5" "e0c62601-fe6a-4059-a766-17fe2665eb87"
+			"e1e33c98-c041-4207-bd96-d0b9f4fca723" "e397071d-77fd-498d-b2e5-7877d5129c18"
+			"e56bb3d1-4ce3-4680-933d-21bd5386c4ed" "e66bd139-7e43-4cf0-953e-eaa98a40a455"
+			"e675ed98-f010-4d4e-a2f4-39100d6ef0c9" "ea0dcd19-100e-4615-87bc-8739b6196df2"
+			"eaea9cf2-c4c7-48ae-8814-8be04513cc7b" "ee7a6e0b-2640-4eee-a666-79d4a5a1ba71"
+			"efa20a33-05a5-4845-b9c7-1a2ed3bde62a" "f8392fb7-1727-42de-addf-222e62a606ab"
+			"f8693f4d-2a6c-43e3-9fd1-e111b607e2b5" "f990f56a-b038-4edc-b88b-f4c28103237a"
+			"fb0132fe-90cd-413c-8656-ad32d2f5060e" "ff752cec-332c-4d77-8c58-ac79cfa3c9f7"
+		)
+	)
+	(group ""
+		(uuid "d9a14996-00ea-4f56-967e-332b22fce368")
+		(members "0460a6dc-9a79-40aa-832c-e0a131d35bad" "049a0b87-57d7-403f-99a0-26c5a44125de"
+			"0fee0e56-9449-4901-801a-af2192bcc978" "12da7188-662c-4664-b6ea-e72482537040"
+			"22a88d49-e65c-4a11-8985-eabc77bd3252" "2c1f3f2e-c8ab-43ee-babf-94f1ffb82e1c"
+			"308adaf9-e95e-47d9-8b91-a0dc84d98f8c" "3a7f5670-5bec-4b1d-8424-ad1f7248f037"
+			"3c2e5214-cdf1-4bf5-b556-48bce0405c86" "3e7b782b-78ed-41a4-9ca0-64d04874b1e2"
+			"3eb9e884-219f-4898-8901-717602769610" "413dc212-cd4c-45d9-a801-96a76a51f018"
+			"4cb69290-cd07-4b20-82f2-aee442b38a07" "50a5400b-0bff-4497-8c42-2d33022791be"
+			"6103e399-40b1-429d-873a-50647f6d87b1" "63573667-3ff3-48d9-acc4-ed33802272db"
+			"682d2cf8-8662-4fb8-adad-4af8e7e5ca68" "749d3190-8c40-40e9-a41c-5f1d13e74471"
+			"9cae0f14-2eae-4052-9e7e-c03bd27b48aa" "9e3e389c-b4d2-4bb9-b7da-d43230ec47fb"
+			"b0f5db53-c2f4-43e5-b600-cbaa009e6d9e" "cb15efac-af69-4fae-b541-271de7c13b41"
+			"cfa35109-5ad5-468b-af7a-853cedd6f417" "dea87210-6ad5-48e4-971b-0cbd2711c59c"
+			"edc253fd-5388-4c3d-8037-3dd298d4eaeb" "f9f4e87a-1186-4706-9577-f51e1b2cf104"
+		)
+	)
+)
